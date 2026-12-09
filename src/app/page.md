@@ -14,4 +14,6 @@
 
 {% quick-link title="The Four Factors of Problem-Solving Performance" icon="plugins" href="/docs/problem-solving" description="Alan Schoenfeld's four factors of problem-solving performance are resources, heuristics, control and beliefs. Control and beliefs are the high-value targets." /%}
 
+{% quick-link title="Pragmatic Functional Programming" icon="theming" href="/docs/pragmatic-fp" description="Start with pure functions and let the advanced concepts arrive as needed. It separates logic, state and IO, with no arcana required." /%}
+
 {% /quick-links %}
