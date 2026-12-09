@@ -16,7 +16,7 @@ The intermediate engineers were hesitating.
 I wanted to engage them, but I was still finding my feet in the code base.
 The tension forced me to rely on soft skills, three of which proved very effective: initiate, facilitate, drive.
 
-**Initiate** is posing a concrete question, or a concrete topic, that draws people in.
+**Initiating** is posing a concrete question, or a concrete topic, that draws people in.
 "Does anybody have anything they want to discuss?" is too abstract.
 It relies on others to bring the substance, and it gets crickets.
 There is a spectrum.
