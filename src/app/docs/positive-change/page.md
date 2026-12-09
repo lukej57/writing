@@ -33,3 +33,14 @@ merely thinking he would be interested.
 In fact, he was so interested that he implemented the idea!
 Alone, I did not manage positive change.
 Together, my coworker and I brought all three elements to the table.
+
+This is a useful lens for recurring concerns.
+The idea is to direct your attention:
+if you want something to change,
+you need the three elements.
+This line of thinking helps to:
+
+1. Solve serious problems, and
+2. Dissolve unserious problems.
+
+Doing both keeps discussions fruitful.
