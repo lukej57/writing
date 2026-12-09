@@ -12,4 +12,6 @@
 
 {% quick-link title="The Three Elements of Positive Change" icon="lightbulb" href="/docs/positive-change" description="Positive change takes insight, vision and work ethic. Without all three elements, nothing changes." /%}
 
+{% quick-link title="The Four Factors of Problem-Solving Performance" icon="plugins" href="/docs/problem-solving" description="Alan Schoenfeld's four factors of problem-solving performance are resources, heuristics, control and beliefs. Control and beliefs are the high-value targets." /%}
+
 {% /quick-links %}
