@@ -16,4 +16,6 @@
 
 {% quick-link title="Pragmatic Functional Programming" icon="theming" href="/docs/pragmatic-fp" description="Start with pure functions and let the advanced concepts arrive as needed. It separates logic, state and IO, with no arcana required." /%}
 
+{% quick-link title="Defining Leadership" icon="presets" href="/docs/defining-leadership" description="Leadership is taking responsibility for the whole of something, and enabling and motivating others to play their part in that whole." /%}
+
 {% /quick-links %}
