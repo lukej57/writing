@@ -8,7 +8,7 @@
 
 {% quick-link title="The Dark Side of DRY" icon="warning" href="/docs/dark-side-of-dry" description="How the \"Don't Repeat Yourself\" principle can lead to implicit coupling and technical debt." /%}
 
-{% quick-link title="Composition-over-Hierarchy in Vanilla Rails Views" icon="installation" href="/docs/composition-over-hierarchy-for-views" description="How yielding partials and pushing behaviour into templates prevents the maintainability nightmare of fixed hierarchical views." /%}
+{% quick-link title="Composition over Hierarchy in Vanilla Rails Views" icon="installation" href="/docs/composition-over-hierarchy-for-views" description="How yielding partials and pushing behaviour into templates prevents the maintainability nightmare of fixed hierarchical views." /%}
 
 {% quick-link title="The Three Elements of Positive Change" icon="lightbulb" href="/docs/positive-change" description="Positive change takes insight, vision and work ethic. Without all three elements, nothing changes." /%}
 
