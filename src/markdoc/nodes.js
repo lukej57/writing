@@ -64,6 +64,21 @@ const nodes = {
       },
     },
   },
+  link: {
+    ...defaultNodes.link,
+    transform(node, config) {
+      let attributes = node.transformAttributes(config)
+      let children = node.transformChildren(config)
+
+      // Prefix href with basePath if it starts with /
+      if (attributes.href && attributes.href.startsWith('/')) {
+        const basePath = process.env.NEXT_PUBLIC_BASE_PATH || ''
+        attributes.href = `${basePath}${attributes.href}`
+      }
+
+      return new Tag('a', attributes, children)
+    },
+  },
   image: {
     ...defaultNodes.image,
     transform(node, config) {

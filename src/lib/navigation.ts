@@ -2,7 +2,10 @@ export const navigation = [
   {
     title: 'Ruby/Rails',
     links: [
-      { title: 'Composable Views in Rails', href: '/docs/composable-views' },
+      {
+        title: 'Composition-over-Hierarchy in Vanilla Rails Views',
+        href: '/docs/composition-over-hierarchy-for-views',
+      },
       { title: 'T::Struct in Context', href: '/docs/t-struct-in-context' },
     ],
   },
