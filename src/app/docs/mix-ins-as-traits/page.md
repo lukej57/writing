@@ -13,6 +13,7 @@ Ruby already has SI, so modules should do the trait job: small capabilities, hos
 A trait is an interface / base-class hybrid: a contract plus a partial implementation built on it.
 "Trait" is a spectrum — Ruby module, Scala trait, Rust trait, Haskell type class — and each step right removes a way to reach into the host.
 Base classes are deep and thin (a hefty settings-provider family); traits are wide and shallow (`Enumerable`).
+Inheritance is the first stage of reuse; a mixin is the second, extending it across families once duplication has emerged between distinct roles.
 The pathologies are the swap: a shallow base class, a deep trait.
 Collaborators when reuse outgrows a single host.
 Rails occupies the SI slot on models, views, and controllers — if every piece of logic stays there, `include` is the only reuse operator left.
@@ -214,6 +215,23 @@ See [The One Job of a Concern](/docs/one-job-of-a-concern).
 
 The papers do not discuss dependency injection; that rung is ours.
 "Composition" there means trait composition (flattening methods into a class), not object collaboration.
+
+**Inheritance is primary; mixins are secondary.**
+Reuse inside a class comes in two stages.
+Stage one is the parent.
+When several classes are variations of one role, the shared body goes on a base class and each child holds only its differences.
+A child that adds nothing is still worth having: it gives the variant its own name, and a place for its overrides when they arrive.
+Stage two is the mixin.
+A class has one parent, so inheritance cannot share code between classes with distinct roles that sit in different families.
+A mixin carries one capability across those families and layers onto whichever parent each class already has.
+It extends the reach of inheritance.
+It does not replace it.
+The order is also the order of arrival.
+Write the base class when the second variant of a role appears.
+Wait for the mixin until the duplication has emerged across classes with distinct purposes.
+A mixin written first is doing the parent's job, or guessing at a capability nobody has needed twice.
+That is why stage two is the rarer one.
+Primary is an order, not a rank: the parent still has to be deep and thin to earn the slot.
 
 **Complementary in two directions.**
 Inside a class: SI + traits scale *this* object (role variation plus capabilities); DI is what you reach for when the reused thing wants its own lifetime and boundary.
